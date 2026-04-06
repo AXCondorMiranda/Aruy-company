@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ARYU COMPANY - Nosotros</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- i18n (i18next) -->
+    <script src="https://unpkg.com/i18next@23/i18next.min.js"></script>
+  </head>
+
+  <body>
+    <!-- ===== ENCABEZADO ===== -->
+    <header class="header">
+      <div class="header-inner">
+        <!-- BARRA SUPERIOR -->
+        <div class="top-bar">
+          <div class="lang-switch" id="langSwitch">
+            <button class="lang-current" id="langBtn" type="button">
+              ES ▼
+            </button>
+            <ul class="lang-menu" id="langMenu">
+              <li><a href="#es" data-lang="es">Español</a></li>
+              <li><a href="#en" data-lang="en">Inglés</a></li>
+              <li><a href="#cat" data-lang="ca">Catalán</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- NAV BAR -->
+        <div class="nav-bar">
+          <!-- Logo -->
+          <div class="logo">
+            <img
+              src="img/aruy_logo.svg"
+              alt="ARYU COMPANY"
+              class="logo-img"
+              loading="eager"
+            />
+          </div>
+
+          <!-- Menú -->
+          <nav class="nav">
+            <ul>
+              <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+
+              <li class="dropdown">
+                <a
+                  href="#servicios"
+                  class="dropdown-toggle"
+                  data-i18n="nav.services"
+                  >Servicios ▾</a
+                >
+                <ul class="dropdown-menu">
+                  <li>
+                    <a href="reformas_integrales.html" data-i18n="nav.sv1"
+                      >Reformas integrales y albañilería</a
+                    >
+                  </li>
+                  <li>
+                    <a href="lampisteria.html" data-i18n="nav.sv2"
+                      >Lampisteria en general</a
+                    >
+                  </li>
+                  <li>
+                    <a href="pintura_decoracion.html" data-i18n="nav.sv3"
+                      >Pintura, acabados y decoración</a
+                    >
+                  </li>
+                  <li>
+                    <a href="transporte-y-mudanza.html" data-i18n="nav.sv4"
+                      >Transporte y mudanzas</a
+                    >
+                  </li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="nosotros.html" data-i18n="nav.about">Nosotros</a>
+              </li>
+              <li>
+                <a href="galeria.html" data-i18n="nav.gallery">Galería</a>
+              </li>
+              <li>
+                <a href="contacto.html" data-i18n="nav.contact">Contacto</a>
+              </li>
+            </ul>
+
+            <!-- Línea deslizante -->
+            <span class="nav-indicator"></span>
+          </nav>
+
+          <!-- Cotiza -->
+          <div class="header-actions">
+            <a href="#cotiza" class="btn-cta" data-i18n="nav.quote"
+              >Cotiza aquí</a
+            >
+          </div>
+
+          <!-- Contáctanos derecha -->
+          <div class="contact-top">
+            <span data-i18n="nav.contactUs">Contáctanos</span>
+            <a href="tel:931286805" class="phone-number"
+              ><img src="img/iconos/wsp_icon.svg" alt="" />931 286 805</a
+            >
+          </div>
+
+          <!-- Burger mobile -->
+          <button class="burger" id="burgerBtn">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section id="nosotros" class="nosotros-section">
+      <div class="nosotros-container">
+        <!-- Píldora título -->
+        <div class="nosotros-pill" data-i18n="about.whoPill">
+          ¿Quiénes somos?
+        </div>
+
+        <!-- Íconos hexagonales decorativos -->
+        <div class="hex-icon hex-top-left">
+          <img src="img/icon_nosotros_s_i.webp" alt="Servicio 1" />
+        </div>
+        <div class="hex-icon hex-top-right">
+          <img src="img/icon_nosotros_s_d.webp" alt="Servicio 2" />
+        </div>
+        <div class="hex-icon hex-bottom-left">
+          <img src="img/icon_nosotros_a_i.webp" alt="Servicio 3" />
+        </div>
+        <div class="icono-hexadecimal-inferior-derecha">
+          <img src="img/icon_nosotros_a_d.webp" alt="Servicio 4" />
+        </div>
+
+        <!-- Layout principal: 2 columnas de texto + logo centrado -->
+        <div class="nosotros-layout">
+          <!-- Columna izquierda -->
+          <div class="nosotros-col nosotros-left">
+            <img
+              src="img/nosotros_tri_left.webp"
+              alt=""
+              class="shape-tri shape-tri-left"
+            />
+
+            <h2 data-i18n="about.heroTitle">
+              Creamos<br />
+              soluciones para<br />
+              transformar tu<br />
+              espacio
+            </h2>
+          </div>
+
+          <!-- Columna derecha -->
+          <div class="nosotros-col nosotros-right">
+            <img
+              src="img/nosotros_tri_right.webp"
+              alt=""
+              class="shape-tri shape-tri-right"
+            />
+            <p data-i18n="about.heroText">
+              Con años de experiencia en <br />
+              reformas, mantenimiento y <br />
+              transporte, trabajamos para <br />
+              ofrecer resultados que <br />
+              combinan calidad, <br />
+              puntualidad y confianza.
+            </p>
+          </div>
+
+          <!-- Logo principal visible, centrado -->
+          <img
+            src="img/iconos/nosotros_icon.svg"
+            alt="ARYU COMPANY"
+            class="nosotros-logo-visible"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="vision-mision" class="vm-section">
+      <div class="vm-container">
+        <div class="vm-grid">
+          <article class="vm-card">
+            <div class="vm-icon">
+              <img src="img/iconos/vision_icon.svg" alt="Visión" />
+            </div>
+            <div class="vm-body">
+              <h3 data-i18n="about.visionTitle">Visión</h3>
+              <p data-i18n="about.visionText">
+                Nuestra visión es liderar el sector de las reformas digitales
+                integrales, la ferretería moderna y el transporte, integrando
+                las nuevas tecnologías para ofrecer un servicio más eficiente,
+                conectado y humano.
+              </p>
+            </div>
+          </article>
+
+          <article class="vm-card">
+            <div class="vm-icon">
+              <img src="img/iconos/mision_icon.svg" alt="Misión" />
+            </div>
+            <div class="vm-body">
+              <h3 data-i18n="about.missionTitle">Misión</h3>
+              <p data-i18n="about.missionText">
+                Nuestra misión es brindar soluciones integrales en ferretería,
+                reformas y transporte, combinando, experiencia y compromiso
+                humano para satisfacer las necesidades de cada cliente.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Barra de estadísticas -->
+        <div class="stats-bar">
+          <div class="stat">
+            <div class="stat-icon">
+              <img src="img/iconos/anos_de_experiencia.svg" alt="" />
+            </div>
+            <div class="stat-number">+10</div>
+            <div class="stat-label" data-i18n="stats.yearsExp">
+              años de <br />
+              <span>experiencia</span>
+            </div>
+          </div>
+
+          <div class="stat">
+            <div class="stat-icon">
+              <img src="img/iconos/clientes_satisfechos.svg" alt="" />
+            </div>
+            <div class="stat-number">+1200</div>
+            <div class="stat-label" data-i18n="stats.happyClients">
+              clientes<br />
+              <span>satisfechos</span>
+            </div>
+          </div>
+
+          <div class="stat">
+            <div class="stat-icon">
+              <img
+                src="img/iconos/proyectos_realizados.svg"
+                alt=""
+                id="proyectos_realizados_icon"
+              />
+            </div>
+            <div class="stat-number">+900</div>
+            <div class="stat-label" data-i18n="stats.projects">
+              proyectos<br />
+              <span>realizados</span>
+            </div>
+          </div>
+
+          <div class="stat">
+            <div class="stat-icon">
+              <img src="img/iconos/anos_de_garantia.svg" alt="" />
+            </div>
+            <div class="stat-number">+1</div>
+            <div class="stat-label" data-i18n="stats.warranty">
+              años de<br />
+              <span>garantía</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="valores" class="valores-section">
+      <div class="valores-container">
+        <div class="valores-intro">
+          <h2 class="v-title" data-i18n="about.valuesTitle">
+            Valores que nos guían
+          </h2>
+          <p class="v-subtitle" data-i18n="about.valuesSubtitle">
+            Te acompañamos con cercanía y compromiso, ofreciendo un trato
+            transparente y humano. Trabajamos como un equipo unido para que cada
+            cliente se sienta parte de nuestro propósito y confíe en cada paso
+            del proceso.
+          </p>
+          <hr class="v-divider" />
+        </div>
+
+        <h3 class="vc-title" data-i18n="about.corpValuesTitle">
+          Valores Corporativos
+        </h3>
+
+        <div class="vc-band">
+          <article class="vc-card vc-card--outline">
+            <div class="vc-icon">
+              <img src="img/iconos/innovacion_icon.svg" alt="Innovación" />
+            </div>
+            <h4 data-i18n="about.v1.title">Innovación:</h4>
+            <p data-i18n="about.v1.text">
+              Apostamos por la tecnología para optimizar la atención, gestión y
+              ejecución de reformas.
+            </p>
+          </article>
+
+          <article class="vc-card vc-card--solid" id="valores-blanco">
+            <div class="vc-icon">
+              <img
+                src="img/iconos/compromiso_icon.svg"
+                alt="Compromiso y confianza"
+              />
+            </div>
+            <h4 id="valores-blanco" data-i18n="about.v2.title">
+              Compromiso<br />y confianza
+            </h4>
+            <p id="valores-blanco" data-i18n="about.v2.text">
+              Actuamos con honestidad, transparencia y compromiso en cada
+              servicio.
+            </p>
+          </article>
+
+          <article class="vc-card vc-card--outline">
+            <div class="vc-icon">
+              <img
+                src="img/iconos/calidad_icon.svg"
+                alt="Calidad y eficiencia"
+              />
+            </div>
+            <h4 data-i18n="about.v3.title">Calidad y<br />eficiencia</h4>
+            <p data-i18n="about.v3.text">
+              Usamos materiales de calidad y procesos eficientes para resultados
+              duraderos.
+            </p>
+          </article>
+
+          <article class="vc-card vc-card--solid">
+            <div class="vc-icon">
+              <img src="img/iconos/cercania_icon.svg" alt="Cercanía humana" />
+            </div>
+            <h4 id="valores-blanco" data-i18n="about.v4.title">
+              Cercanía<br />humana
+            </h4>
+            <p id="valores-blanco" data-i18n="about.v4.text">
+              Combinamos tecnología con un trato cercano y atención
+              personalizada.
+            </p>
+          </article>
+
+          <article class="vc-card vc-card--outline">
+            <div class="vc-icon">
+              <img
+                src="img/iconos/sostenibilidad_icon.svg"
+                alt="Sostenibilidad"
+              />
+            </div>
+            <h4 data-i18n="about.v5.title">Sostenibilidad</h4>
+            <p data-i18n="about.v5.text">
+              Promovemos el progreso con responsabilidad y prácticas
+              sostenibles.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="equipo" class="team-section">
+      <div class="team-container">
+        <div class="team-icon">
+          <img src="img/nuestro_equipo_icon.svg" alt="Equipo ARYU COMPANY" />
+        </div>
+
+        <div class="team-header">
+          <h2 data-i18n="about.teamTitle">Conozca a nuestro equipo</h2>
+          <p data-i18n="about.teamText">
+            Somos un grupo apasionado de expertos comprometidos en brindarle
+            soluciones innovadoras y personalizadas. Cada miembro de nuestro
+            equipo aporta experiencia y dedicación para garantizar su
+            satisfacción y éxito.
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="team-photo"></div>
+            <div class="team-info">
+              <span class="team-name">Soledad Cancha P.</span>
+              <span class="team-role">CEO y Fundadora</span>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-photo"></div>
+            <div class="team-info">
+              <span class="team-name"> Jesús Palomino C.</span>
+              <span class="team-role">Administración</span>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-photo"></div>
+            <div class="team-info">
+              <span class="team-name">Leidy Palomino C.</span>
+              <span class="team-role">Contabilidad y RR.HH</span>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-photo"></div>
+            <div class="team-info">
+              <span class="team-name">Luis Montes B.</span>
+              <span class="team-role">Operario</span>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-photo"></div>
+            <div class="team-info">
+              <span class="team-name">XXXXXXXXXX</span>
+              <span class="team-role">Ayudante</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FORMULARIO COTIZACIÓN ===== -->
+    <section id="cotizar" class="cotiza-section">
+      <div class="cotiza-container">
+        <div class="cotiza-card">
+          <div class="cotiza-img">
+            <img
+              src="img/cotiza-con-nosotros.webp"
+              alt="Trabajos de ARYU Company"
+            />
+          </div>
+
+          <div class="cotiza-content">
+            <div class="cotiza-header">
+              <h2 data-i18n="quote.title">Cotiza con nosotros</h2>
+              <span class="cotiza-pill" data-i18n="quote.pill"
+                >100% online</span
+              >
+            </div>
+
+            <p class="cotiza-text" data-i18n="quote.text">
+              Déjanos tus datos y un asesor de <strong>Aryu Company</strong> se
+              pondrá en contacto contigo de inmediato.
+            </p>
+
+            <form class="cotiza-form">
+              <div class="cotiza-row">
+                <input
+                  type="text"
+                  name="nombre"
+                  placeholder="Nombre y apellido"
+                  data-i18n="quote.phName"
+                  data-i18n-attr="placeholder"
+                />
+                <input
+                  type="tel"
+                  name="telefono"
+                  placeholder="Teléfono o WhatsApp"
+                  data-i18n="quote.phPhone"
+                  data-i18n-attr="placeholder"
+                />
+                <input
+                  type="email"
+                  name="correo"
+                  placeholder="Correo electrónico"
+                  data-i18n="quote.phEmail"
+                  data-i18n-attr="placeholder"
+                />
+              </div>
+
+              <p class="cotiza-legal">
+                <span data-i18n="quote.legalPrefix"
+                  >Al continuar, acepto la</span
+                >
+                <a target="_blank" href="pdf/t&c-Aruy-Company-SLU.pdf" data-i18n="quote.privacy">Política de privacidad</a
+                >.
+              </p>
+
+              <button type="submit" class="cotiza-btn" data-i18n="quote.btn">
+                Solicitar cotización
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer-aryu">
+      <div class="footer-container">
+        <!-- Columna logo + descripción + redes -->
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="img/iconos/aruy_icon_footer.svg" alt="ARUY COMPANY, SL" />
+          </div>
+
+          <p class="footer-description" data-i18n="footer.desc">
+            Ofrecemos un servicio integral basado en la calidad, la eficiencia y
+            la confianza. Cada proyecto se desarrolla con profesionalismo y
+            precisión, garantizando resultados sólidos, estéticos y ajustados a
+            las necesidades de cada cliente.
+          </p>
+
+          <div class="footer-social">
+            <a
+              target="_blank"
+              href="https://www.facebook.com/share/1FWCcxYiYe/"
+              aria-label="Facebook"
+              ><img src="img/iconos/fb_icon.svg" alt=""
+            /></a>
+            <a
+              target="_blank"
+              href="https://www.instagram.com/aruy.companyb?igsh=MWE4dzE5am84a3lqZw=="
+              aria-label="Instagram"
+              ><img src="img/iconos/ig_icon.svg" alt=""
+            /></a>
+            <a
+              target="_blank"
+              href="https://www.tiktok.com/@aruycompanysl?_r=1&_t=ZS-93vPP1RGcVU"
+              aria-label="TikTok"
+              ><img src="img/iconos/tk_icon.svg" alt=""
+            /></a>
+            <a target="_blank" href="#" aria-label="YouTube"
+              ><img src="img/iconos/yt_icon.svg" alt=""
+            /></a>
+          </div>
+        </div>
+
+        <!-- Separador vertical -->
+        <div class="footer-divider-vert"></div>
+
+        <!-- Columna Servicios principales -->
+        <div class="footer-col">
+          <h3 data-i18n="footer.servicesTitle">Servicios principales</h3>
+          <div class="footer-bar"></div>
+          <ul>
+            <li>Reformas integrales y albañilería</li>
+            <li>Lampisteria en general</li>
+            <li>Pintura, acabados y decoración</li>
+            <li>Ingeniería, arquitectura e interiorismo</li>
+            <li>Transporte y mudanzas</li>
+          </ul>
+        </div>
+
+        <!-- Columna Sobre nosotros -->
+        <div class="footer-col">
+          <h3 data-i18n="footer.aboutTitle">Sobre nosotros</h3>
+          <div class="footer-bar"></div>
+          <ul>
+            <li><a href="#inicio">Pág. principal</a></li>
+            <li><a href="#nosotros">¿Por qué Aruy Company?</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#nosotros">Nosotros </a></li>
+            <li><a href="#cotizar">Contáctanos</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna Contacto -->
+        <div class="footer-col">
+          <h3 data-i18n="footer.contactTitle">Contacto</h3>
+          <div class="footer-bar"></div>
+          <ul>
+            <li>
+              <img
+                src="img/iconos/ubicacion_aruy_icon.svg"
+                alt="icono-ubicación"
+              />
+              Av. de la Mare de Déu de Montserrat, 49, Tienda 1, Horta Guinardó,
+              08024 Barcelona
+            </li>
+            <li>
+              <img src="img/iconos/correo_aruy_icon.svg" alt="icono-correo" />
+              <a href="mailto:info@aruycompany.es">info@aruycompany.es</a>
+            </li>
+            <li>
+              <img src="img/iconos/horario_icon.svg" alt="" /> Lunes – Viernes
+              9:00 am a 20:00 h
+            </li>
+            <li>
+              <img src="img/iconos/horario_icon.svg" alt="" /> Sábados 10:00 am
+              a 13:00 h
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Parte inferior: líneas + texto + enlaces legales -->
+      <div class="footer-bottom">
+        <div class="footer-center-line">
+          <span>2025 Multiactividad AruyCompany S.L.U.</span>
+        </div>
+
+        <div class="footer-links">
+          <a href="#">Política de privacidad</a>
+          <span>|</span>
+          <a
+            href="pdf/t&c-Aruy-Company-SLU.pdf"
+            download="Terminos-y-condiciones-de-servicio.pdf"
+            >Términos y condiciones</a
+          >
+          <span>|</span>
+          <a href="#" class="footer-link-book">
+            <img src="img/iconos/libro_reclamacion.svg" alt="" />
+            Libro de reclamaciones
+          </a>
+          <span>|</span>
+          <a href="pdf/numeros-de-cuenta.pdf" download="Números-de-cuenta.pdf"
+            >Números de cuenta</a
+          >
+        </div>
+      </div>
+    </footer>
+    <!-- ===== WHATSAPP FLOAT ===== -->
+    <a
+      href="https://wa.me/51931286805"
+      class="whatsapp-float"
+      target="_blank"
+      aria-label="WhatsApp"
+    >
+      <img src="img/iconos/wsp-icon-num.svg" alt="" />
+    </a>
+
+    <!-- === WIDGET PRECIO (BOTTOM FLOAT) === -->
+    <div class="precio-widget">
+      <!-- Botón flotante -->
+      <button id="precioBtn" class="precio-btn">
+        <img src="img/iconos/form_icon.svg" alt="" />
+        <span data-i18n="priceWidget.btn">Te damos precio</span>
+      </button>
+
+      <!-- Panel deslizable -->
+      <div id="precioPanel" class="precio-panel">
+        <div class="precio-box">
+          <div class="panel-header">
+            <h3 data-i18n="priceWidget.title">
+              Te damos precio<br />y soluciones sin compromiso
+            </h3>
+            <button id="closePrecio" class="close-precio">✕</button>
+          </div>
+
+          <form class="precio-form">
+            <input
+              name="nombre"
+              type="text"
+              placeholder="Nombre y Apellido"
+              data-i18n="priceWidget.phName"
+              data-i18n-attr="placeholder"
+              required
+            />
+            <input
+              name="email"
+              type="email"
+              placeholder="Correo electrónico"
+              data-i18n="priceWidget.phEmail"
+              data-i18n-attr="placeholder"
+              required
+            />
+            <input
+              name="telefono"
+              type="tel"
+              placeholder="Teléfono"
+              data-i18n="priceWidget.phPhone"
+              data-i18n-attr="placeholder"
+              required
+            />
+            <input
+              name="codigo_postal"
+              type="text"
+              placeholder="Código Postal"
+              data-i18n="priceWidget.phZip"
+              data-i18n-attr="placeholder"
+              required
+            />
+            <textarea
+              name="descripcion"
+              required
+              placeholder="Descripción breve de tu reforma"
+              data-i18n="priceWidget.phDesc"
+              data-i18n-attr="placeholder"
+            ></textarea>
+
+            <div class="privacy">
+              <input type="checkbox" id="pcheck" required />
+              <label for="pcheck" data-i18n="priceWidget.privacy"
+                >Acepto la Política de Privacidad</label
+              >
+            </div>
+
+            <button
+              type="submit"
+              class="precio-enviar"
+              data-i18n="priceWidget.send"
+            >
+              Enviar
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

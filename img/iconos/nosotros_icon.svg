@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_2" data-name="Capa 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 487.58 417.92">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: #005d95;
+      }
+
+      .cls-3 {
+        fill: #ffb300;
+      }
+    </style>
+  </defs>
+  <g id="Capa_1-2" data-name="Capa 1">
+    <g>
+      <polygon class="cls-2" points="0 417.92 212.96 0 274.63 0 487.58 417.92 0 417.92"/>
+      <circle class="cls-3" cx="243.79" cy="126.56" r="55.87"/>
+      <path class="cls-1" d="M392.14,356.63L243.79,102.16l-148.35,254.47h0l97.42-103.57,57.02,60.62v-131.34h4.5c11.69,0,21.17,9.48,21.17,21.17v137.46l14.47,15.38v-120.32h4.5c11.69,0,21.17,9.48,21.17,21.17v99.43h76.44Z"/>
+    </g>
+  </g>
+</svg>

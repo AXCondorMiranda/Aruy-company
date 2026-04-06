@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ARYU COMPANY - Ingenieria y arquitectura</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- i18n (i18next) -->
+    <script src="https://unpkg.com/i18next@23/i18next.min.js"></script>
+  </head>
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+      <div class="header-inner">
+        <!-- TOP BAR -->
+        <div class="top-bar">
+          <div class="lang-switch" id="langSwitch">
+            <button class="lang-current" id="langBtn" type="button">
+              ES ▼
+            </button>
+            <ul class="lang-menu" id="langMenu">
+              <li><a href="#es" data-lang="es">Español</a></li>
+              <li><a href="#en" data-lang="en">Inglés</a></li>
+              <li><a href="#cat" data-lang="ca">Catalán</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- NAV BAR -->
+        <div class="nav-bar">
+          <!-- Logo -->
+          <div class="logo">
+            <img
+              src="img/aruy_logo.svg"
+              alt="ARYU COMPANY"
+              class="logo-img"
+              loading="eager"
+            />
+          </div>
+
+          <!-- Menú -->
+          <nav class="nav">
+            <ul>
+              <li><a href="index.html" class="active" data-i18n="nav.home">Inicio</a></li>
+
+<li class="dropdown">
+  <a href="#servicios" class="dropdown-toggle" data-i18n="nav.services">Servicios ▾</a>
+  <ul class="dropdown-menu">
+    <li><a href="reformas_integrales.html" data-i18n="nav.sv1">Reformas integrales y albañilería</a></li>
+    <li><a href="lampisteria.html" data-i18n="nav.sv2">Lampistería en general</a></li>
+    <li><a href="pintura_decoracion.html" data-i18n="nav.sv3">Pintura, acabados y decoración</a></li>
+    <li><a href="transporte-y-mudanza.html" data-i18n="nav.sv4">Transporte y mudanzas</a></li>
+  </ul>
+</li>
+
+<li><a href="nosotros.html" data-i18n="nav.about">Nosotros</a></li>
+<li><a href="galeria.html" data-i18n="nav.gallery">Galería</a></li>
+<li><a href="contacto.html" data-i18n="nav.contact">Contacto</a></li>
+
+<a href="#cotiza" class="btn-cta" data-i18n="nav.quote">Cotiza aquí</a>
+
+<span data-i18n="nav.contactUs">Contáctanos</span>
+            <a href="tel:931286805" class="phone-number"
+              ><img src="img/iconos/wsp_icon.svg" alt="" />931 286 805</a
+            >
+          </div>
+
+          <!-- Burger mobile -->
+          <button class="burger" id="burgerBtn">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <section class="visual-3d">
+  <div class="container visual-3d-inner">
+    <!-- IZQUIERDA: texto -->
+    <div class="visual-3d-left">
+      <h2 class="visual-3d-title">
+  Visualiza tu reforma<br />con diseño 3D
+  <span class="corner corner-tr"></span>
+  <span class="corner corner-bl"></span>
+</h2>
+
+      <p class="visual-3d-text">
+        Dale vida a tu proyecto y comprueba cómo quedará tu espacio antes de construir
+      </p>
+
+      <a class="visual-3d-btn" href="https://wa.me/34645329935" target="_blank">
+        <span class="btn-dot">🟢</span>
+        Deseo más información
+      </a>
+    </div>
+
+    <!-- DERECHA: forma + imagen -->
+    <div class="visual-3d-right">
+  <div class="shape-orange">
+    <div class="shape-orange__arc"></div>
+
+    <img
+      class="visual-3d-house"
+      src="img/tu-casa-3d.webp"
+      alt="Casa 3D"
+      loading="lazy"
+    />
+  </div>
+</div>
+  </div>
+</section>
+
+  </body>

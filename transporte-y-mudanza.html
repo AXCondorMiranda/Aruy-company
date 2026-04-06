@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARYU COMPANY - Transporte y mudanzas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header-inner">
+      <!-- TOP BAR -->
+      <div class="top-bar">
+        <div class="lang-switch">
+          <button class="lang-current">ES ▼</button>
+          <ul class="lang-menu">
+            <li><a href="#es">Español</a></li>
+            <li><a href="#en">Inglés</a></li>
+            <li><a href="#cat">Catalán</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- NAV BAR -->
+      <div class="nav-bar">
+        <!-- Logo -->
+        <div class="logo">
+          <img src="img/aruy_logo.svg" alt="ARYU COMPANY" class="logo-img" loading="eager" />
+        </div>
+
+        <!-- Menú -->
+        <nav class="nav">
+          <ul>
+            <li><a href="index.html" class="active">Inicio</a></li>
+            <li class="dropdown">
+              <a href="#servicios" class="dropdown-toggle">Servicios ▾</a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a href="reformas_integrales.html">Reformas integrales y albañilería</a>
+                </li>
+                <li><a href="lampisteria.html">Lampistería en general</a></li>
+                <li>
+                  <a href="pintura_decoracion.html">Pintura, acabados y decoración</a>
+                </li>
+                <li>
+                  <a href="transporte-y-mudanza.html">Transporte y mudanzas</a>
+                </li>
+              </ul>
+            </li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+
+          <!-- Línea deslizante -->
+          <span class="nav-indicator"></span>
+        </nav>
+
+        <!-- Cotiza -->
+        <div class="header-actions">
+          <a href="#cotiza" class="btn-cta">Cotiza aquí</a>
+        </div>
+
+        <!-- Contáctanos derecha -->
+        <div class="contact-top">
+          <span>Contáctanos</span>
+          <a href="tel:931286805" class="phone-number"><img src="img/iconos/wsp_icon.svg" alt="" />931 286 805</a>
+        </div>
+
+        <!-- Burger mobile -->
+        <button class="burger" id="burgerBtn">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="mudanza-hero">
+    <div class="mudanza-text">
+      <h1>Pide tu movilidad<br />de mudanza en minutos</h1>
+
+      <p>
+        Nos encargamos del transporte, carga y descarga de tus pertenencias
+        con puntualidad y total cuidado.
+      </p>
+
+      <a href="#" class="mudanza-btn">
+        <img src="img/iconos/wsp_icon3.svg" alt="" />Solicita tu movilidad
+        ahora
+      </a>
+    </div>
+
+    <div class="mudanza-image">
+
+    </div>
+  </section>
+  <!-- ===== ICONOS SERVICIOS ===== -->
+  <section id="servicios" class="services-strip">
+    <div class="container">
+      <div class="services-carousel">
+        <button class="services-arrow left" aria-label="Anterior">‹</button>
+
+        <div class="services-track-wrapper">
+          <div class="services-track">
+            <!-- 9 íconos (ejemplo) -->
+            <div class="service-item">
+              <div class="service-icon">
+                <img src="img/iconos/fontaneria.svg" alt="Fontanería" loading="lazy" />
+              </div>
+              <p>Fontanería</p>
+            </div>
+            <div class="service-item">
+              <div class="service-icon">
+                <img src="img/iconos/pintura.svg" alt="Servicio de pintura" loading="lazy" />
+              </div>
+              <p>Pintura</p>
+            </div>
+            <div class="service-item">
+              <div class="service-icon">
+                <img src="img/iconos/electricidad.svg" alt="Servicio de Electricidad" loading="lazy" />
+              </div>
+              <p>Electricidad</p>
+            </div>
+            <div class="service-item">
+              <div class="service-icon">
+                <img src="img/iconos/falso_techo.svg" alt="Servicio de falso techo" loading="lazy" />
+              </div>
+              <p>Falso techo</p>
+            </div>
+            <div class="service-item">
+              <div class="service-icon">
+                <img src="img/iconos/calefaccion.svg" alt="Servicio de calefacción" loading="lazy" />
+              </div>
+              <p>Calefacción</p>
+            </div>
+            <div class="service-item">
+              <div class="service-icon">
+                <img src="img/iconos/mantenimiento_hogar.svg" alt="Servicio de mantenimiento del hogar"
+                  loading="lazy" />
+              </div>
+              <p>Mantenimiento<br />del hogar</p>
+            </div>
+            <div class="service-item">
+              <div class="service-icon">
+                <img src="img/iconos/transporte.svg" alt="Servicio de transporte" loading="lazy" />
+              </div>
+              <p>Transporte y mudanzas</p>
+            </div>
+            <div class="service-item">
+              <div class="service-icon">
+                <img src="img/iconos/reformas_integrales.svg" alt="Servicio de reformas integrales" loading="lazy" />
+              </div>
+              <p>Reformas integrales</p>
+            </div>
+          </div>
+        </div>
+
+        <button class="services-arrow right" aria-label="Siguiente">›</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="solicitar-mov-box">
+    <div class="solicitar-mov-content">
+      <!-- COLUMNA IZQUIERDA -->
+      <div class="solicitar-left">
+        <div class="solicitar-title">
+          <h2>
+            Solicitar<br />
+            movilidad
+          </h2>
+          <span class="solicitar-ahora">ahora</span>
+        </div>
+
+        <div class="solicitar-divider"></div>
+
+        <div class="solicitar-info">
+          <img src="img/iconos/location.svg" alt="" class="solicitar-icon" />
+          <p>
+            Envíanos tu<br />
+            ubicación y<br />
+            llegamos en<br />
+            minutos
+          </p>
+        </div>
+      </div>
+
+      <!-- COLUMNA DERECHA (FORMULARIO) -->
+      <form class="solicitar-form">
+        <!-- INPUT DE DIRECCIÓN -->
+        <div class="input-wrapper">
+          <input type="text" placeholder="Dirección" class="input-text" />
+          <span class="input-plus">+</span>
+        </div>
+
+        <!-- FILA TELÉFONO (70%) + ENVIAR (30%) -->
+        <div class="row-tel-enviar">
+          <div class="input-wrapper flex-70">
+            <input type="text" placeholder="Teléfono o WhatsApp" class="input-text" id="telefono-wsp-transporte" />
+          </div>
+
+          <button class="btn-enviar flex-30">
+            Enviar <img src="img/iconos/icon_enviar_movilidad.svg" alt="" />
+          </button>
+        </div>
+
+        <p class="aviso">Al continuar, acepto la Política de privacidad</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="mudanza-servicios">
+    <div class="mudanza-servicios-container">
+      <h2 class="mudanza-servicios-title">
+        Nuestros servicios de<br />
+        transporte y mudanza
+      </h2>
+
+      <div class="mudanza-servicios-grid">
+        <!-- 1 - IZQUIERDA -->
+        <article class="serv-card serv-left">
+          <div class="serv-icon">
+            <img src="img/iconos/mudanzas_particulares_icon.svg" alt="" />
+          </div>
+          <div class="serv-text">
+            <h3>Mudanzas particulares</h3>
+            <p>Traslado completo de tu vivienda con embalaje y montaje.</p>
+          </div>
+        </article>
+
+        <!-- 2 - DERECHA -->
+        <article class="serv-card serv-right">
+          <div class="serv-icon">
+            <img src="img/iconos/mudanzas_empresariales_icon.svg" alt="" />
+          </div>
+          <div class="serv-text">
+            <h3>Mudanzas empresariales</h3>
+            <p>Transporte rápido y seguro de oficinas o locales.</p>
+          </div>
+        </article>
+
+        <!-- 3 - IZQUIERDA -->
+        <article class="serv-card serv-left">
+          <div class="serv-icon">
+            <img src="img/iconos/transporte_icon.svg" alt="" />
+          </div>
+          <div class="serv-text">
+            <h3>Transporte general</h3>
+            <p>Entrega de mercancías y paquetería en toda la región.</p>
+          </div>
+        </article>
+
+        <!-- 4 - DERECHA -->
+        <article class="serv-card serv-right">
+          <div class="serv-icon">
+            <img src="img/iconos/desmontaje-icon.svg" alt="" />
+          </div>
+          <div class="serv-text">
+            <h3>Desmontaje y montaje</h3>
+            <p>Muebles, electrodomésticos y más, con total cuidado.</p>
+          </div>
+        </article>
+
+        <!-- 5 - IZQUIERDA (y FULL en desktop) -->
+        <article class="serv-card serv-left serv-card-full">
+          <div class="serv-icon">
+            <img src="img/iconos/desalojo_icon.svg" alt="" />
+          </div>
+          <div class="serv-text">
+            <h3>Desalojo o vaciado</h3>
+            <p>Limpieza y traslado de objetos viejos.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="como-funciona">
+    <div class="cf-container">
+      <h2 class="cf-title">¿Cómo funciona?</h2>
+
+      <div class="cf-steps">
+        <!-- Paso 1 -->
+        <div class="cf-step">
+          <div class="cf-number">1</div>
+          <h3>Completa el formulario</h3>
+          <p>Cuéntanos qué necesitas<br />y dónde estás</p>
+        </div>
+
+        <!-- Paso 2 -->
+        <div class="cf-step">
+          <div class="cf-number">2</div>
+          <h3>Recibe tu presupuesto</h3>
+          <p>Te respondemos en<br />menos de 1 hora</p>
+        </div>
+
+        <!-- Paso 3 -->
+        <div class="cf-step">
+          <div class="cf-number">3</div>
+          <h3>Nos encargamos del resto</h3>
+          <p>Transporte, carga y<br />descarga incluidos</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mudanza-cotiza">
+    <div class="mudanza-cotiza-inner">
+      <!-- COLUMNA IZQUIERDA -->
+      <div class="mudanza-left">
+        <div class="mudanza-title">
+          <h2>Cotiza tu<br />mudanza</h2>
+          <span class="badge-ahora">ahora</span>
+        </div>
+        <!-- NUEVO: línea amarilla de separación -->
+        <div class="mudanza-separator"></div>
+
+        <div class="mudanza-mini">
+          <img src="img/iconos/mudanzas_particulares_icon.svg" alt="" class="mudanza-mini-icon" />
+          <p>Calcula tu<br />mudanza en<br />minutos</p>
+        </div>
+      </div>
+
+      <!-- COLUMNA DERECHA / FORMULARIO -->
+      <form class="mudanza-form">
+        <!-- Nombre completo: 100% -->
+        <div class="row-full">
+          <input type="text" placeholder="Nombre completo" />
+        </div>
+
+        <!-- Teléfono y correo: 50% / 50% -->
+        <div class="row-2">
+          <input type="tel" placeholder="Teléfono o WhatsApp" />
+          <input type="email" placeholder="Correo electrónico" />
+        </div>
+
+        <div class="row-full select-wrapper">
+          <select>
+            <option value="">Tipo de servicio</option>
+            <option value="particular">Mudanza particular</option>
+            <option value="empresarial">Mudanza empresarial</option>
+            <option value="transporte">Transporte general</option>
+            <option value="desalojo">Desalojo y vaciado</option>
+          </select>
+        </div>
+
+        <!-- Dirección de origen: 100% -->
+        <div class="row-full">
+          <input type="text" placeholder="Dirección de origen" />
+        </div>
+
+        <!-- Dirección de destino: 100% -->
+        <div class="row-full">
+          <input type="text" placeholder="Dirección de destino" />
+        </div>
+
+        <!-- Fecha del servicio: 100% -->
+        <div class="row-full">
+          <input type="date" placeholder="Fecha del servicio" />
+        </div>
+
+        <!-- Observaciones: 100% -->
+        <div class="row-full">
+          <textarea placeholder="Observaciones"></textarea>
+        </div>
+
+        <!-- Aviso + botón Enviar -->
+        <div class="form-bottom">
+          <p class="aviso-mudanza">
+            Al continuar, acepto la <a href="#">Política de privacidad</a>
+          </p>
+          <button type="submit" class="btn-mudanza-enviar">
+            Enviar
+            <img src="img/iconos/icon_enviar_movilidad.svg" class="img-mudanza-enviar" alt="" />
+          </button>
+        </div>
+      </form>
+
+      <!-- CARRETERA PEGADA ABAJO IZQUIERDA -->
+      <div class="mudanza-road">
+        <img src="img/iconos/galeria-carretera.svg" alt="" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CANALES DE ATENCIÓN ===== -->
+  <section class="channels-section">
+    <div class="containe-channels">
+      <h2 class="channels-title" data-i18n="channels.title">
+        Canales de atención al cliente
+      </h2>
+      <p class="channels-text" data-i18n="channels.text">
+        Tu proyecto, nuestra prioridad. Llámanos o envíanos un mensaje y
+        recibe atención inmediata de nuestro equipo profesional, listo para
+        ayudarte en cada paso.
+      </p>
+
+      <div class="channels-buttons">
+        <a href="tel:931286805" target="_blank" class="channel-btn channel-emergency">
+          <div class="channel-icon">
+            <img src="img/iconos/icon_emergencia.svg" alt="" />
+          </div>
+
+          <div class="channel-content">
+            <span class="channel-label" data-i18n="channels.emergency">EMERGENCIA</span>
+            <span class="channel-number">931 286 805</span>
+          </div>
+        </a>
+
+        <a href="https://wa.me/34623232671" target="_blank" class="channel-btn channel-info">
+          <div class="channel-icon">
+            <img src="img/iconos/wsp_icon_informe.svg" alt="" />
+          </div>
+
+          <div class="channel-content" id="informes-channel">
+            <span class="channel-label" data-i18n="channels.info">Informes</span>
+            <span class="channel-number">623 23 26 71</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+  <!-- ===== FORMULARIO COTIZACIÓN ===== -->
+  <section id="cotizar" class="cotiza-section">
+    <div class="cotiza-container">
+      <div class="cotiza-card">
+        <!-- Columna imagen -->
+        <div class="cotiza-img">
+          <img src="img/cotiza-con-nosotros.webp" alt="Trabajos de ARYU Company" />
+        </div>
+
+        <!-- Columna contenido -->
+        <div class="cotiza-content">
+          <div class="cotiza-header">
+            <h2>Cotiza con nosotros</h2>
+            <span class="cotiza-pill">100% online</span>
+          </div>
+
+          <p class="cotiza-text">
+            Déjanos tus datos y un asesor de <strong>Aryu Company</strong> se
+            pondrá en contacto contigo de inmediato.
+          </p>
+
+          <form class="cotiza-form">
+            <div class="cotiza-row">
+              <input type="text" name="nombre" placeholder="Nombre y apellido" />
+              <input type="tel" name="telefono" placeholder="Teléfono o WhatsApp" />
+              <input type="email" name="correo" placeholder="Correo electrónico" />
+            </div>
+
+            <p class="cotiza-legal">
+              Al continuar, acepto la <a href="#">Política de privacidad</a>.
+            </p>
+
+            <button type="submit" class="cotiza-btn">
+              Solicitar cotización
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer-aryu">
+    <div class="footer-container">
+      <!-- Columna logo + descripción + redes -->
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="img/iconos/aruy_icon_footer.svg" alt="ARUY COMPANY, SL" />
+        </div>
+
+        <p class="footer-description" data-i18n="footer.desc">
+          Ofrecemos un servicio integral basado en la calidad, la eficiencia y
+          la confianza. Cada proyecto se desarrolla con profesionalismo y
+          precisión, garantizando resultados sólidos, estéticos y ajustados a
+          las necesidades de cada cliente.
+        </p>
+
+        <div class="footer-social">
+          <a target="_blank" href="https://www.facebook.com/share/1FWCcxYiYe/" aria-label="Facebook"><img
+              src="img/iconos/fb_icon.svg" alt="" /></a>
+          <a target="_blank" href="https://www.instagram.com/aruy.companyb?igsh=MWE4dzE5am84a3lqZw=="
+            aria-label="Instagram"><img src="img/iconos/ig_icon.svg" alt="" /></a>
+          <a target="_blank" href="https://www.tiktok.com/@aruycompanysl?_r=1&_t=ZS-93vPP1RGcVU"
+            aria-label="TikTok"><img src="img/iconos/tk_icon.svg" alt="" /></a>
+          <a target="_blank" href="#" aria-label="YouTube"><img src="img/iconos/yt_icon.svg" alt="" /></a>
+        </div>
+      </div>
+
+      <!-- Separador vertical -->
+      <div class="footer-divider-vert"></div>
+
+      <!-- Columna Servicios principales -->
+      <div class="footer-col">
+        <h3 data-i18n="footer.servicesTitle">Servicios principales</h3>
+        <div class="footer-bar"></div>
+        <ul>
+          <li>Reformas integrales y albañilería</li>
+          <li>Electricidad, fontanería y climatización</li>
+          <li>Montaje e instalación de cocinas</li>
+          <li>Pintura, acabados y decoración</li>
+          <li>Ingeniería, arquitectura e interiorismo</li>
+          <li>Gestión inmobiliaria y mantenimiento de pisos</li>
+          <li>Transporte y mudanzas</li>
+        </ul>
+      </div>
+
+      <!-- Columna Sobre nosotros -->
+      <div class="footer-col">
+        <h3 data-i18n="footer.aboutTitle">Sobre nosotros</h3>
+        <div class="footer-bar"></div>
+        <ul>
+          <li><a href="#inicio">Pág. principal</a></li>
+          <li><a href="#nosotros">¿Por qué Aruy Company?</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#cotizar">Contáctanos</a></li>
+        </ul>
+      </div>
+
+      <!-- Columna Contacto -->
+      <div class="footer-col">
+        <h3 data-i18n="footer.contactTitle">Contacto</h3>
+        <div class="footer-bar"></div>
+        <ul>
+          <li>
+            <img src="img/iconos/ubicacion_aruy_icon.svg" alt="icono-ubicación" /> Av. de la Mare de Déu de Montserrat,
+            49, Horta-Guinardó, 08024 Barcelona
+          </li>
+          <li>
+            <img src="img/iconos/correo_aruy_icon.svg" alt="icono-correo" />
+            <a href="mailto:info@aruycompany.es">info@aruycompany.es</a>
+          </li>
+          <li>
+            <img src="img/iconos/horario_icon.svg" alt="" /> Lunes – Viernes
+            9:00 am a 20:00 h
+          </li>
+          <li>
+            <img src="img/iconos/horario_icon.svg" alt="" /> Sábados 10:00 am a 13:00 pm
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Parte inferior: líneas + texto + enlaces legales -->
+    <div class="footer-bottom">
+      <div class="footer-center-line">
+        <span>2025 Multiactividad AruyCompany S.L.U.</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="#">Política de privacidad</a>
+        <span>|</span>
+        <a href="pdf/t&c-Aruy-Company-SLU.pdf" download="Terminos-y-condiciones-de-servicio.pdf">Términos y
+          condiciones</a>
+        <span>|</span>
+        <a href="#" class="footer-link-book">
+          <img src="img/iconos/libro_reclamacion.svg" alt="" />
+          Libro de reclamaciones
+        </a>
+        <span>|</span>
+        <a href="pdf/numeros-de-cuenta.pdf" download="Números-de-cuenta.pdf">Números de cuenta</a>
+      </div>
+    </div>
+  </footer>
+  <!-- ===== WHATSAPP FLOAT ===== -->
+  <a href="https://wa.me/51931286805" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+    <img src="img/iconos/wsp-icon-num.svg" alt="">
+  </a>
+
+  <!-- === WIDGET PRECIO (BOTTOM FLOAT) === -->
+  <div class="precio-widget">
+    <!-- Botón flotante -->
+    <button id="precioBtn" class="precio-btn">
+      <img src="img/iconos/form_icon.svg" alt="" />
+      <span data-i18n="priceWidget.btn">Te damos precio</span>
+    </button>
+
+    <!-- Panel deslizable -->
+    <div id="precioPanel" class="precio-panel">
+      <div class="precio-box">
+        <div class="panel-header">
+          <h3 data-i18n="priceWidget.title">Te damos precio<br />y soluciones sin compromiso</h3>
+          <button id="closePrecio" class="close-precio">✕</button>
+        </div>
+
+        <form class="precio-form">
+          <input name="nombre" type="text" placeholder="Nombre y Apellido" data-i18n="priceWidget.phName"
+            data-i18n-attr="placeholder" required />
+          <input name="email" type="email" placeholder="Correo electrónico" data-i18n="priceWidget.phEmail"
+            data-i18n-attr="placeholder" required />
+          <input name="telefono" type="tel" placeholder="Teléfono" data-i18n="priceWidget.phPhone"
+            data-i18n-attr="placeholder" required />
+          <input name="codigo_postal" type="text" placeholder="Código Postal" data-i18n="priceWidget.phZip"
+            data-i18n-attr="placeholder" required />
+          <textarea name="descripcion" required placeholder="Descripción breve de tu reforma"
+            data-i18n="priceWidget.phDesc" data-i18n-attr="placeholder"></textarea>
+
+          <div class="privacy">
+            <input type="checkbox" id="pcheck" required />
+            <label for="pcheck" data-i18n="priceWidget.privacy">Acepto la Política de Privacidad</label>
+          </div>
+
+          <button type="submit" class="precio-enviar" data-i18n="priceWidget.send">Enviar</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_2" data-name="Capa 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28.06 29.3">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        stroke: #42c6f2;
+        stroke-miterlimit: 10;
+        stroke-width: 2.79px;
+      }
+
+      .cls-2 {
+        fill: #fec426;
+      }
+    </style>
+  </defs>
+  <g id="Capa_1-2" data-name="Capa 1">
+    <g>
+      <circle class="cls-1" cx="13.68" cy="15.62" r="12.29"/>
+      <path class="cls-2" d="M13.57,14.48c-.13.14-.35.18-.52.08l-7.72-4.27c-.12-.06-.23-.09-.33-.09-.21,0-.38.11-.5.24-.17.2-.29.55-.04.89q.17.23,0,0l8.84,11.96c.23.31.59.48.97.46.38-.02.72-.23.91-.57L27.95,1.07c.23-.4.04-.75-.19-.92-.23-.17-.59-.24-.89.08l-13.3,14.25h0Z"/>
+    </g>
+  </g>
+</svg>

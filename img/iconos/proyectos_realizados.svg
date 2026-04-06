@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_2" data-name="Capa 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 97.46 91.1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #00c98a;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 1.68px;
+      }
+    </style>
+  </defs>
+  <g id="Capa_1-2" data-name="Capa 1">
+    <g>
+      <path id="path4544" class="cls-1" d="M73.86,67.71H16.04V23.39h57.82v44.33Z"/>
+      <g id="g4546">
+        <path id="path4548" class="cls-1" d="M44.29,51.42l4.44-2.97h25.13v19.26h-25.13v-12.88"/>
+      </g>
+      <g id="g4550">
+        <path id="path4552" class="cls-1" d="M48.73,42.36v-18.98h25.13v25.06h-25.13l-4.44-2.28"/>
+      </g>
+      <path id="path4554" class="cls-1" d="M64.96,38.95h-7.32v-7.32h7.32v7.32Z"/>
+      <path id="path4556" class="cls-1" d="M30.44,48.45h-7.32v-7.32h7.32v7.32Z"/>
+      <path id="path4558" class="cls-1" d="M64.96,61.37h-7.32v-7.32h7.32v7.32Z"/>
+      <g id="g4560">
+        <path id="path4562" class="cls-1" d="M26.78,36.36v-2.13"/>
+      </g>
+      <g id="g4564">
+        <path id="path4566" class="cls-1" d="M26.78,29.93v-2.13"/>
+      </g>
+      <g id="g4568">
+        <path id="path4570" class="cls-1" d="M33.81,60.22h2.13"/>
+      </g>
+      <g id="g4572">
+        <path id="path4574" class="cls-1" d="M26.78,60.22h2.13"/>
+      </g>
+      <g id="g4576">
+        <path id="path4578" class="cls-1" d="M26.78,53.11v2.13"/>
+      </g>
+      <g id="g4580">
+        <path id="path4582" class="cls-1" d="M40.24,60.22h2.13"/>
+      </g>
+      <g id="g4586">
+        <g id="g4592">
+          <path id="path4594" class="cls-1" d="M.84,70.19v14.29c0-3.19,2.59-5.78,5.78-5.78h84.22c3.19,0,5.78-2.59,5.78-5.78"/>
+        </g>
+        <g id="g4596">
+          <path id="path4598" class="cls-1" d="M79.58,12.4H6.62c-3.19,0-5.78,2.59-5.78,5.78v45.84"/>
+        </g>
+        <g id="g4600">
+          <path id="path4602" class="cls-1" d="M90.84,12.4h-5.11"/>
+        </g>
+        <g id="g4604">
+          <path id="path4606" class="cls-1" d="M6.62,78.7v11.56c-3.19,0-5.78-2.59-5.78-5.78s2.59-5.78,5.78-5.78Z"/>
+        </g>
+        <g id="g4608">
+          <path id="path4610" class="cls-1" d="M90.84,51.67V.84c3.19,0,5.78,2.59,5.78,5.78v66.3c0-3.19-2.59-5.78-5.78-5.78v-9.29"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

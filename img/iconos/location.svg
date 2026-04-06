@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_2" data-name="Capa 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 83.7 75.29">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #00c98a;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 4.16px;
+      }
+    </style>
+  </defs>
+  <g id="Capa_1-2" data-name="Capa 1">
+    <g id="g802">
+      <g id="g808">
+        <path id="path810" class="cls-1" d="M32.38,4.35c2.84-1.45,6.06-2.27,9.47-2.27,11.53,0,20.88,9.35,20.88,20.88,0,13.5-15.08,28.95-20.88,35.3-5.8-6.36-20.88-21.81-20.88-35.3,0-3.41.82-6.63,2.27-9.47"/>
+      </g>
+      <g id="g812">
+        <path id="path814" class="cls-1" d="M41.85,34.86c6.55,0,11.9-5.34,11.9-11.9s-5.34-11.9-11.9-11.9-11.9,5.34-11.9,11.9,5.34,11.9,11.9,11.9Z"/>
+      </g>
+      <g id="g816">
+        <path id="path818" class="cls-1" d="M71.99,71.06l9.63,2.16-18.12-27.42-10.03-1.13M32.03,47.03l-.37.11-12.65-3.16L2.08,63.47l21.26,9.74,26.4-7.14,9.63,2.16"/>
+      </g>
+      <g id="g820">
+        <path id="path822" class="cls-1" d="M31.66,47.14l-8.24,25.8"/>
+      </g>
+      <g id="g824">
+        <path id="path826" class="cls-1" d="M47.96,51.51l1.75,14.32"/>
+      </g>
+      <g id="g828">
+        <path id="path830" class="cls-1" d="M27.08,8.2h0"/>
+      </g>
+      <g id="g832">
+        <path id="path834" class="cls-1" d="M65.68,69.64h0"/>
+      </g>
+    </g>
+  </g>
+</svg>

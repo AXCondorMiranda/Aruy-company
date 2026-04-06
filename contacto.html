@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ARYU COMPANY - Contacto</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/i18next@23/i18next.min.js"></script>
+  </head>
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+      <div class="header-inner">
+        <!-- TOP BAR -->
+        <div class="top-bar">
+          <div class="lang-switch" id="langSwitch">
+            <button class="lang-current" id="langBtn" type="button">
+              ES ▼
+            </button>
+            <ul class="lang-menu" id="langMenu">
+              <li><a href="#es" data-lang="es">Español</a></li>
+              <li><a href="#en" data-lang="en">Inglés</a></li>
+              <li><a href="#cat" data-lang="ca">Catalán</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- NAV BAR -->
+        <div class="nav-bar">
+          <!-- Logo -->
+          <div class="logo">
+            <img
+              src="img/aruy_logo.svg"
+              alt="ARYU COMPANY"
+              class="logo-img"
+              loading="eager"
+            />
+          </div>
+
+          <!-- Menú -->
+          <nav class="nav">
+            <ul>
+              <li>
+                <a href="index.html" class="active" data-i18n="nav.home"
+                  >Inicio</a
+                >
+              </li>
+
+              <li class="dropdown">
+                <a
+                  href="#servicios"
+                  class="dropdown-toggle"
+                  data-i18n="nav.services"
+                  >Servicios ▾</a
+                >
+                <ul class="dropdown-menu">
+                  <li>
+                    <a href="reformas_integrales.html" data-i18n="nav.sv1"
+                      >Reformas integrales y albañilería</a
+                    >
+                  </li>
+                  <li>
+                    <a href="lampisteria.html" data-i18n="nav.sv2"
+                      >Lampistería en general</a
+                    >
+                  </li>
+                  <li>
+                    <a href="pintura_decoracion.html" data-i18n="nav.sv3"
+                      >Pintura, acabados y decoración</a
+                    >
+                  </li>
+                  <li>
+                    <a href="transporte-y-mudanza.html" data-i18n="nav.sv4"
+                      >Transporte y mudanzas</a
+                    >
+                  </li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="nosotros.html" data-i18n="nav.about">Nosotros</a>
+              </li>
+              <li>
+                <a href="galeria.html" data-i18n="nav.gallery">Galería</a>
+              </li>
+              <li>
+                <a href="contacto.html" data-i18n="nav.contact">Contacto</a>
+              </li>
+            </ul>
+
+            <!-- Línea deslizante -->
+            <span class="nav-indicator"></span>
+          </nav>
+
+          <!-- Cotiza -->
+          <div class="header-actions">
+            <a href="#cotiza" class="btn-cta" data-i18n="nav.quote">Cotiza aquí</a>
+          </div>
+
+          <!-- Contáctanos derecha -->
+          <div class="contact-top">
+            <span data-i18n="nav.contactUs">Contáctanos</span>
+            <a href="tel:931286805" class="phone-number"
+              ><img src="img/iconos/wsp_icon.svg" alt="" />931 286 805</a
+            >
+          </div>
+
+          <!-- Burger mobile -->
+          <button class="burger" id="burgerBtn">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <!-- ===== SECCIÓN AYUDA ===== -->
+    <section class="help-section">
+      <div class="help-container">
+       <div class="help-pill" data-i18n="contact.helpPill">Estamos aquí para ayudarte</div>
+
+        <div class="help-card">
+          <!-- Columna izquierda -->
+          <div class="help-col help-col-left">
+            <div class="help-map"></div>
+
+            <div class="help-location">
+              <h3 data-i18n="contact.city">Barcelona</h3>
+              <p>
+                Av. de la Mare de Déu de Montserrat, 49 Tienda 1,<br />
+                Horta-Guinardó, 08024 Barcelona
+              </p>
+            </div>
+          </div>
+
+          <!-- Columna derecha -->
+          <div class="help-col help-col-right">
+            <div class="help-box">
+              <iframe class="maps-aruy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2992.1347214271177!2d2.1635462999999997!3d41.4145941!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4a3b0305cb565%3A0xcd3a9dba1c4ea7ef!2sAruy%20Company%20SL%20-%20Lampisteria%20-%20Reformas%20Integrales%20-%20Barcelona!5e0!3m2!1ses-419!2spe!4v1772993622658!5m2!1ses-419!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <div class="help-actions">
+              <!-- Fila 1 -->
+              <div class="help-actions-row">
+                <a href="">
+                  <button class="help-btn help-btn--outline">
+                    <span class="help-icon"><img src="img/iconos/icon-correo-contacto.svg" alt=""></span> <span class="letter-contacto" data-i18n="contact.sendEmail">Enviar correo</span>
+                  </button>
+                </a>
+                
+                <a href="https://maps.app.goo.gl/zAWKirJpcuxs8tJ1A" target="_blank">
+                  <button class="help-btn help-btn--outline">
+                    <span class="help-icon"><img src="img/iconos/icon-ubicacion-contacto.svg" alt=""></span> <span class="letter-contacto" data-i18n="contact.howToGet">Cómo llegar</span>
+                  </button>
+                </a>
+                
+              </div>
+
+              <!-- Fila 2 -->
+              <div class="help-actions-row">
+                <a href="">
+                  <button class="help-btn help-btn--phone" id="help-btn-40">
+                    <span class="help-icon"><img src="img/iconos/icon-llamada-contacto.svg" alt=""></span> <span class="letter-contacto">931 286 805</span> 
+                  </button>
+                </a>
+                <a href="">
+                  <button class="help-btn help-btn--whatsapp" id="help-btn-40">
+                    <span class="help-icon"><img src="img/iconos/wsp-contacto.svg" alt=""></span> <span class="letter-contacto">623 23 26 71</span>
+                  </button>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FORMULARIO COTIZACIÓN ===== -->
+    <section id="cotizar" class="cotiza-section">
+      <div class="cotiza-container">
+        <div class="cotiza-card">
+          <!-- Columna imagen -->
+          <div class="cotiza-img">
+            <img
+              src="img/cotiza-con-nosotros.webp"
+              alt="Trabajos de ARYU Company"
+            />
+          </div>
+
+          <!-- Columna contenido -->
+          <div class="cotiza-content">
+            <div class="cotiza-header">
+              <h2 data-i18n="quote.title">Cotiza con nosotros</h2>
+              <span class="cotiza-pill" data-i18n="quote.pill">100% online</span>
+            </div>
+
+            <p class="cotiza-text" data-i18n="quote.text">
+              Déjanos tus datos y un asesor de <strong>Aryu Company</strong> se
+              pondrá en contacto contigo de inmediato.
+            </p>
+
+            <form class="cotiza-form">
+              <div class="cotiza-row">
+                <input type="text" name="nombre" placeholder="Nombre y apellido"
+  data-i18n="quote.phName" data-i18n-attr="placeholder" />
+                
+<input type="tel" name="telefono" placeholder="Teléfono o WhatsApp"
+  data-i18n="quote.phPhone" data-i18n-attr="placeholder" />
+                <input type="email" name="correo" placeholder="Correo electrónico"
+  data-i18n="quote.phEmail" data-i18n-attr="placeholder" />
+              </div>
+
+              <p class="cotiza-legal">
+                <span data-i18n="quote.legalPrefix">Al continuar, acepto la</span>
+  <a href="#" data-i18n="quote.privacy">Política de privacidad</a>.
+              </p>
+
+              <button type="submit" class="cotiza-btn" data-i18n="quote.btn">
+                Solicitar cotización
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer-aryu">
+      <div class="footer-container">
+        <!-- Columna logo + descripción + redes -->
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="img/iconos/aruy_icon_footer.svg" alt="ARUY COMPANY, SL" />
+          </div>
+
+          <p class="footer-description" data-i18n="footer.desc">
+            Ofrecemos un servicio integral basado en la calidad, la eficiencia y
+            la confianza. Cada proyecto se desarrolla con profesionalismo y
+            precisión, garantizando resultados sólidos, estéticos y ajustados a
+            las necesidades de cada cliente.
+          </p>
+
+          <div class="footer-social">
+            <a
+              target="_blank"
+              href="https://www.facebook.com/share/1FWCcxYiYe/"
+              aria-label="Facebook"
+              ><img src="img/iconos/fb_icon.svg" alt=""
+            /></a>
+            <a
+              target="_blank"
+              href="https://www.instagram.com/aruy.companyb?igsh=MWE4dzE5am84a3lqZw=="
+              aria-label="Instagram"
+              ><img src="img/iconos/ig_icon.svg" alt=""
+            /></a>
+            <a
+              target="_blank"
+              href="https://www.tiktok.com/@aruycompanysl?_r=1&_t=ZS-93vPP1RGcVU"
+              aria-label="TikTok"
+              ><img src="img/iconos/tk_icon.svg" alt=""
+            /></a>
+            <a target="_blank" href="#" aria-label="YouTube"
+              ><img src="img/iconos/yt_icon.svg" alt=""
+            /></a>
+          </div>
+        </div>
+
+        <!-- Separador vertical -->
+        <div class="footer-divider-vert"></div>
+
+        <!-- Columna Servicios principales -->
+        <div class="footer-col">
+          <h3 data-i18n="footer.servicesTitle">Servicios principales</h3>
+          <div class="footer-bar"></div>
+          <ul>
+            <li>Reformas integrales y albañilería</li>
+            <li>Lampisteria en general</li>
+            <li>Pintura, acabados y decoración</li>
+            <li>Ingeniería, arquitectura e interiorismo</li>
+            <li>Transporte y mudanzas</li>
+          </ul>
+        </div>
+
+        <!-- Columna Sobre nosotros -->
+        <div class="footer-col">
+          <h3 data-i18n="footer.aboutTitle">Sobre nosotros</h3>
+          <div class="footer-bar"></div>
+          <ul>
+            <li><a href="#inicio">Pág. principal</a></li>
+            <li><a href="#nosotros">¿Por qué Aruy Company?</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#nosotros">Nosotros </a></li>
+            <li><a href="#cotizar">Contáctanos</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna Contacto -->
+        <div class="footer-col">
+          <h3 data-i18n="footer.contactTitle">Contacto</h3>
+          <div class="footer-bar"></div>
+          <ul>
+            <li>
+              <img
+                src="img/iconos/ubicacion_aruy_icon.svg"
+                alt="icono-ubicación"
+              />
+              Av. de la Mare de Déu de Montserrat, 49, Tienda 1, Horta Guinardó,
+              08024 Barcelona
+            </li>
+            <li>
+              <img src="img/iconos/correo_aruy_icon.svg" alt="icono-correo" />
+              <a href="mailto:info@aruycompany.es">info@aruycompany.es</a>
+            </li>
+            <li>
+              <img src="img/iconos/horario_icon.svg" alt="" /> Lunes – Viernes
+              9:00 am a 20:00 h
+            </li>
+            <li>
+              <img src="img/iconos/horario_icon.svg" alt="" /> Sábados 10:00 am
+              a 13:00 h
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Parte inferior: líneas + texto + enlaces legales -->
+      <div class="footer-bottom">
+        <div class="footer-center-line">
+          <span>2025 Multiactividad AruyCompany S.L.U.</span>
+        </div>
+
+        <div class="footer-links">
+          <a href="#">Política de privacidad</a>
+          <span>|</span>
+          <a
+            href="pdf/t&c-Aruy-Company-SLU.pdf"
+            download="Terminos-y-condiciones-de-servicio.pdf"
+            >Términos y condiciones</a
+          >
+          <span>|</span>
+          <a href="#" class="footer-link-book">
+            <img src="img/iconos/libro_reclamacion.svg" alt="" />
+            Libro de reclamaciones
+          </a>
+          <span>|</span>
+          <a href="pdf/numeros-de-cuenta.pdf" download="Números-de-cuenta.pdf"
+            >Números de cuenta</a
+          >
+        </div>
+      </div>
+    </footer>
+        <!-- ===== WHATSAPP FLOAT ===== -->
+    <a
+      href="https://wa.me/51931286805"
+      class="whatsapp-float"
+      target="_blank"
+      aria-label="WhatsApp"
+    >
+      <img src="img/iconos/wsp-icon-num.svg" alt="">
+    </a>
+
+    <!-- === WIDGET PRECIO (BOTTOM FLOAT) === -->
+    <div class="precio-widget">
+      <!-- Botón flotante -->
+      <button id="precioBtn" class="precio-btn">
+        <img src="img/iconos/form_icon.svg" alt="" />
+  <span data-i18n="priceWidget.btn">Te damos precio</span>
+      </button>
+
+      <!-- Panel deslizable -->
+      <div id="precioPanel" class="precio-panel">
+        <div class="precio-box">
+        <div class="panel-header">
+          <h3 data-i18n="priceWidget.title">Te damos precio<br />y soluciones sin compromiso</h3>
+          <button id="closePrecio" class="close-precio">✕</button>
+        </div>
+
+        <form class="precio-form">
+          <input name="nombre" type="text" placeholder="Nombre y Apellido" data-i18n="priceWidget.phName" data-i18n-attr="placeholder" required />
+          <input name="email" type="email" placeholder="Correo electrónico" data-i18n="priceWidget.phEmail" data-i18n-attr="placeholder" required />
+          <input name="telefono" type="tel" placeholder="Teléfono" data-i18n="priceWidget.phPhone" data-i18n-attr="placeholder" required />
+          <input name="codigo_postal" type="text" placeholder="Código Postal" data-i18n="priceWidget.phZip" data-i18n-attr="placeholder" required />
+          <textarea name="descripcion" required placeholder="Descripción breve de tu reforma" data-i18n="priceWidget.phDesc" data-i18n-attr="placeholder"></textarea>
+
+          <div class="privacy">
+            <input type="checkbox" id="pcheck" required />
+            <label for="pcheck" data-i18n="priceWidget.privacy">Acepto la Política de Privacidad</label>
+          </div>
+
+          <button type="submit" class="precio-enviar" data-i18n="priceWidget.send">Enviar</button>
+        </form>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
