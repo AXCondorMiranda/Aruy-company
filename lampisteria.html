@@ -56,6 +56,7 @@
                 <li>
                   <a href="transporte-y-mudanza.html" data-i18n="nav.sv4">Transporte y mudanzas</a>
                 </li>
+                <li><a href="ingenieria-y-arquitectura.html">Ingenieria y arquitectura</a></li>
               </ul>
             </li>
             <li>
@@ -344,7 +345,7 @@
             pondrá en contacto contigo de inmediato.
           </p>
 
-          <form class="cotiza-form">
+          <form class="cotiza-form" id="form-cotiza">
             <div class="cotiza-row">
               <input type="text" name="nombre" placeholder="Nombre y apellido" data-i18n="quote.phName"
                 data-i18n-attr="placeholder" />
@@ -491,10 +492,10 @@
           <button id="closePrecio" class="close-precio">✕</button>
         </div>
 
-        <form class="precio-form">
+        <form class="precio-form" id="form-precio">
           <input name="nombre" type="text" placeholder="Nombre y Apellido" data-i18n="priceWidget.phName"
             data-i18n-attr="placeholder" required />
-          <input name="email" type="email" placeholder="Correo electrónico" data-i18n="priceWidget.phEmail"
+          <input name="correo" type="email" placeholder="Correo electrónico" data-i18n="priceWidget.phEmail"
             data-i18n-attr="placeholder" required />
           <input name="telefono" type="tel" placeholder="Teléfono" data-i18n="priceWidget.phPhone"
             data-i18n-attr="placeholder" required />

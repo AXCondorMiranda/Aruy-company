@@ -48,6 +48,7 @@
                 <li>
                   <a href="transporte-y-mudanza.html">Transporte y mudanzas</a>
                 </li>
+                <li><a href="ingenieria-y-arquitectura.html">Ingenieria y arquitectura</a></li>
               </ul>
             </li>
             <li><a href="nosotros.html">Nosotros</a></li>
@@ -189,20 +190,20 @@
       </div>
 
       <!-- COLUMNA DERECHA (FORMULARIO) -->
-      <form class="solicitar-form">
+      <form class="solicitar-form" id="form-movilidad">
         <!-- INPUT DE DIRECCIÓN -->
         <div class="input-wrapper">
-          <input type="text" placeholder="Dirección" class="input-text" />
+          <input type="text" name="direccion" placeholder="Dirección" class="input-text" />
           <span class="input-plus">+</span>
         </div>
 
         <!-- FILA TELÉFONO (70%) + ENVIAR (30%) -->
         <div class="row-tel-enviar">
           <div class="input-wrapper flex-70">
-            <input type="text" placeholder="Teléfono o WhatsApp" class="input-text" id="telefono-wsp-transporte" />
+            <input type="text" name="telefono" placeholder="Teléfono o WhatsApp" class="input-text" id="telefono-wsp-transporte" />
           </div>
 
-          <button class="btn-enviar flex-30">
+          <button type="submit" class="btn-enviar flex-30">
             Enviar <img src="img/iconos/icon_enviar_movilidad.svg" alt="" />
           </button>
         </div>
@@ -325,20 +326,20 @@
       </div>
 
       <!-- COLUMNA DERECHA / FORMULARIO -->
-      <form class="mudanza-form">
+      <form class="mudanza-form" id="form-mudanza">
         <!-- Nombre completo: 100% -->
         <div class="row-full">
-          <input type="text" placeholder="Nombre completo" />
+          <input type="text" name="nombre" placeholder="Nombre completo" />
         </div>
 
         <!-- Teléfono y correo: 50% / 50% -->
         <div class="row-2">
-          <input type="tel" placeholder="Teléfono o WhatsApp" />
-          <input type="email" placeholder="Correo electrónico" />
+          <input type="tel" name="telefono"  placeholder="Teléfono o WhatsApp" />
+          <input type="email" name="correo" placeholder="Correo electrónico" />
         </div>
 
         <div class="row-full select-wrapper">
-          <select>
+          <select name="tipo_servicio">
             <option value="">Tipo de servicio</option>
             <option value="particular">Mudanza particular</option>
             <option value="empresarial">Mudanza empresarial</option>
@@ -349,22 +350,22 @@
 
         <!-- Dirección de origen: 100% -->
         <div class="row-full">
-          <input type="text" placeholder="Dirección de origen" />
+          <input name="direccion_origen" type="text" placeholder="Dirección de origen">
         </div>
 
         <!-- Dirección de destino: 100% -->
         <div class="row-full">
-          <input type="text" placeholder="Dirección de destino" />
+          <input name="direccion_destino" type="text" placeholder="Dirección de destino" />
         </div>
 
         <!-- Fecha del servicio: 100% -->
         <div class="row-full">
-          <input type="date" placeholder="Fecha del servicio" />
+          <input name="fecha_servicio" type="date" placeholder="Fecha del servicio" />
         </div>
 
         <!-- Observaciones: 100% -->
         <div class="row-full">
-          <textarea placeholder="Observaciones"></textarea>
+          <textarea name="observaciones" placeholder="Observaciones"></textarea>
         </div>
 
         <!-- Aviso + botón Enviar -->
@@ -444,7 +445,7 @@
             pondrá en contacto contigo de inmediato.
           </p>
 
-          <form class="cotiza-form">
+          <form class="cotiza-form" id="form-cotiza">
             <div class="cotiza-row">
               <input type="text" name="nombre" placeholder="Nombre y apellido" />
               <input type="tel" name="telefono" placeholder="Teléfono o WhatsApp" />
@@ -586,10 +587,10 @@
           <button id="closePrecio" class="close-precio">✕</button>
         </div>
 
-        <form class="precio-form">
+       <form class="precio-form" id="form-precio">
           <input name="nombre" type="text" placeholder="Nombre y Apellido" data-i18n="priceWidget.phName"
             data-i18n-attr="placeholder" required />
-          <input name="email" type="email" placeholder="Correo electrónico" data-i18n="priceWidget.phEmail"
+          <input name="correo" type="email" placeholder="Correo electrónico" data-i18n="priceWidget.phEmail"
             data-i18n-attr="placeholder" required />
           <input name="telefono" type="tel" placeholder="Teléfono" data-i18n="priceWidget.phPhone"
             data-i18n-attr="placeholder" required />

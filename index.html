@@ -57,6 +57,7 @@
                       >Transporte y mudanzas</a
                     >
                   </li>
+                  <li><a href="ingenieria-y-arquitectura.html">Ingenieria y arquitectura</a></li>
                 </ul>
               </li>
 
@@ -449,7 +450,7 @@
       </div>
     </section>
     <!-- ===== FORMULARIO COTIZACIÓN ===== -->
-    <section id="cotizar" class="cotiza-section">
+    <section id="cotiza" class="cotiza-section">
       <div class="cotiza-container">
         <div class="cotiza-card">
           <div class="cotiza-img">
@@ -472,7 +473,7 @@
               pondrá en contacto contigo de inmediato.
             </p>
 
-            <form class="cotiza-form">
+            <form class="cotiza-form" id="form-cotiza" method="post">
               <div class="cotiza-row">
                 <input
                   type="text"
@@ -649,9 +650,9 @@
         <button id="closePrecio" class="close-precio">✕</button>
       </div>
 
-      <form class="precio-form">
+      <form class="precio-form" id="form-precio" method="post">
         <input name="nombre" type="text" placeholder="Nombre y Apellido" required />
-        <input name="email" type="email" placeholder="Correo electrónico" required />
+        <input name="correo" type="email" placeholder="Correo electrónico" required />
         <input name="telefono" type="tel" placeholder="Teléfono" required />
         <input name="codigo_postal" type="text" placeholder="Código Postal" required />
         <textarea name="descripcion" placeholder="Descripción breve de tu reforma" required></textarea>
@@ -669,7 +670,7 @@
   </div>
     </div>
 
-    <script src="script.js"></script>
+    <script defer src="script.js"></script>
     
   </body>
 </html>
